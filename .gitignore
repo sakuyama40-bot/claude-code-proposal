@@ -1,0 +1,6 @@
+*.pptx
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+*.pyc
